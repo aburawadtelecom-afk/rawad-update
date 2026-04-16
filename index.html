@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rawad Telecom</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {background:black;color:white;text-align:center;padding-top:50px;}
+    img {width:200px;}
+    input {padding:10px;width:80%;margin:10px;}
+    button {padding:10px;background:red;color:white;border:none;}
+  </style>
+</head>
+<body>
+
+<img src="https://up6.cc/2026/04/177637992683971.jpg">
+
+<h3>ادخل رقمك لتحديثه</h3>
+
+<input type="text" id="number" placeholder="059XXXXXXXX">
+<br>
+<button onclick="go()">تحديث الآن</button>
+
+<script>
+function go(){
+var num=document.getElementById("number").value;
+if(num==""){alert("ادخل الرقم");return;}
+window.location.href="https://refresh.telecom.co.il/home?number="+num;
+}
+</script>
+
+</body>
+</html>
